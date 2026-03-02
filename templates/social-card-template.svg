@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <!--
+    GitHub Social Preview / Open Graph Card Template
+    Replace {{REPO_NAME}} and {{DESCRIPTION}} with actual values.
+    Recommended: export as PNG at 1280x640 for GitHub.
+  -->
+  <defs>
+    <linearGradient id="mark-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D4AA"/>
+      <stop offset="60%" stop-color="#00B4D8"/>
+      <stop offset="100%" stop-color="#0077B6"/>
+    </linearGradient>
+    <linearGradient id="edge-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FFD0"/>
+      <stop offset="100%" stop-color="#00D4AA"/>
+    </linearGradient>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#161B22"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="640" fill="url(#bg-grad)"/>
+  
+  <!-- Subtle grid pattern -->
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262D" stroke-width="0.5"/>
+  </pattern>
+  <rect width="1280" height="640" fill="url(#grid)" opacity="0.4"/>
+
+  <!-- Logo mark -->
+  <g transform="translate(80, 220) scale(2.5)">
+    <polygon points="24,0 0,28 24,56" fill="#0077B6" opacity="0.65"/>
+    <polygon points="24,0 48,28 24,56" fill="url(#mark-grad)"/>
+    <line x1="24" y1="0" x2="24" y2="56" stroke="url(#edge-grad)" stroke-width="1.5" filter="url(#glow)" opacity="0.9"/>
+    <circle cx="24" cy="0" r="2.5" fill="#00FFD0" opacity="0.85"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="220" y="330" 
+        font-family="'SF Pro Display', 'Segoe UI', 'Helvetica Neue', sans-serif" 
+        font-size="80" font-weight="600" fill="#E6EDF3" letter-spacing="10">HONE</text>
+
+  <!-- Repo name -->
+  <text x="220" y="370" 
+        font-family="'JetBrains Mono', 'SF Mono', monospace" 
+        font-size="18" fill="#00D4AA" letter-spacing="2">{{REPO_NAME}}</text>
+
+  <!-- Description -->
+  <text x="220" y="410" 
+        font-family="'Inter', 'SF Pro Text', sans-serif" 
+        font-size="22" fill="#8B949E">{{DESCRIPTION}}</text>
+
+  <!-- Bottom bar accent -->
+  <rect x="0" y="620" width="1280" height="20" fill="url(#mark-grad)" opacity="0.6"/>
+  
+  <!-- GitHub org -->
+  <text x="1200" y="600" text-anchor="end"
+        font-family="'JetBrains Mono', monospace" 
+        font-size="14" fill="#484F58">github.com/nicehone</text>
+</svg>

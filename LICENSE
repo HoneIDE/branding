@@ -1,0 +1,44 @@
+# Brand Assets License
+
+Copyright (c) 2025 Skelpo GmbH
+
+## Logo and Brand Mark
+
+The Hone name, logo, and brand mark are trademarks of Skelpo GmbH.
+
+You MAY:
+- Use the Hone logo to link to or reference the Hone project
+- Use the Hone logo in articles, blog posts, and presentations about Hone
+- Use the "Powered by Hone" badge in projects built with Hone
+
+You MAY NOT:
+- Use the Hone logo as your own product's logo
+- Modify the Hone logo (colors, proportions, elements)
+- Use the Hone name or logo to imply endorsement by Skelpo GmbH
+- Use the Hone logo in a way that suggests your product is an official Hone product
+
+## Color Definitions and Code
+
+The color definitions, CSS files, Tailwind configurations, Swift extensions,
+TypeScript constants, and JSON tokens in this repository are released under
+the MIT License:
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

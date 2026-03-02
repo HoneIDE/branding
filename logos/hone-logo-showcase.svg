@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="mark-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D4AA"/>
+      <stop offset="60%" stop-color="#00B4D8"/>
+      <stop offset="100%" stop-color="#0077B6"/>
+    </linearGradient>
+    
+    <linearGradient id="mark-grad-edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FFD0"/>
+      <stop offset="100%" stop-color="#00D4AA"/>
+    </linearGradient>
+
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#161B22"/>
+    </linearGradient>
+    
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="900" fill="url(#bg-grad)" rx="16"/>
+
+  <!-- Section Labels -->
+  <text x="300" y="50" fill="#8B949E" font-family="monospace" font-size="13" text-anchor="middle" letter-spacing="3">PRIMARY LOGO</text>
+  <text x="900" y="50" fill="#8B949E" font-family="monospace" font-size="13" text-anchor="middle" letter-spacing="3">ICON MARK</text>
+  <text x="300" y="490" fill="#8B949E" font-family="monospace" font-size="13" text-anchor="middle" letter-spacing="3">LIGHT VARIANT</text>
+  <text x="900" y="490" fill="#8B949E" font-family="monospace" font-size="13" text-anchor="middle" letter-spacing="3">MONOCHROME</text>
+
+  <!-- ============================================ -->
+  <!-- THE MARK CONCEPT:                            -->
+  <!-- A diamond/gem shape with one facet brighter  -->
+  <!-- — represents a honed edge, precision cut.    -->
+  <!-- Think: a gemstone viewed from the side,      -->
+  <!-- or a blade tip pointing up.                  -->
+  <!-- Clean, symmetric, reads at 16px favicon.     -->
+  <!-- ============================================ -->
+
+  <!-- VARIANT 1: Primary Logo (Icon + Wordmark) -->
+  <g transform="translate(300, 250)">
+    <!-- Mark aligned to text baseline/center -->
+    <g transform="translate(-195, -28)">
+      <!-- The honed gem/blade mark — 56px tall, vertically centered with H -->
+      <!-- Left dark facet -->
+      <polygon points="24,0 0,28 24,56" fill="#0077B6" opacity="0.65"/>
+      <!-- Right bright facet -->
+      <polygon points="24,0 48,28 24,56" fill="url(#mark-grad)"/>
+      <!-- Center edge highlight -->
+      <line x1="24" y1="0" x2="24" y2="56" stroke="url(#mark-grad-edge)" stroke-width="1.5" filter="url(#glow)" opacity="0.9"/>
+      <!-- Top point accent -->
+      <circle cx="24" cy="0" r="2.5" fill="#00FFD0" opacity="0.85"/>
+    </g>
+    
+    <!-- Wordmark -->
+    <text x="-135" y="18" 
+          font-family="'SF Pro Display', 'Segoe UI', 'Helvetica Neue', sans-serif" 
+          font-size="68" 
+          font-weight="600" 
+          fill="#E6EDF3" 
+          letter-spacing="10">HONE</text>
+    
+    <!-- Subtitle -->
+    <text x="-135" y="46" 
+          font-family="'SF Mono', 'Fira Code', 'Cascadia Code', monospace" 
+          font-size="13" 
+          fill="#00D4AA" 
+          letter-spacing="5"
+          opacity="0.8">NATIVE CODE EDITOR</text>
+  </g>
+
+  <!-- VARIANT 2: App Icon -->
+  <g transform="translate(900, 220)">
+    <rect x="-70" y="-70" width="140" height="140" rx="30" fill="#151B23" stroke="#30363D" stroke-width="1"/>
+    
+    <!-- Mark scaled up, centered -->
+    <g transform="translate(-32, -38) scale(1.35)">
+      <polygon points="24,0 0,28 24,56" fill="#0077B6" opacity="0.65"/>
+      <polygon points="24,0 48,28 24,56" fill="url(#mark-grad)"/>
+      <line x1="24" y1="0" x2="24" y2="56" stroke="url(#mark-grad-edge)" stroke-width="1.5" filter="url(#glow)" opacity="0.9"/>
+      <circle cx="24" cy="0" r="2.5" fill="#00FFD0" opacity="0.85"/>
+    </g>
+  </g>
+
+  <!-- VARIANT 3: Light Background -->
+  <g transform="translate(300, 680)">
+    <rect x="-260" y="-130" width="520" height="260" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    
+    <g transform="translate(-195, -28)">
+      <polygon points="24,0 0,28 24,56" fill="#0077B6" opacity="0.45"/>
+      <polygon points="24,0 48,28 24,56" fill="#0077B6"/>
+      <line x1="24" y1="0" x2="24" y2="56" stroke="#00B4D8" stroke-width="1.5" opacity="0.9"/>
+      <circle cx="24" cy="0" r="2.5" fill="#00B4D8"/>
+    </g>
+    
+    <text x="-135" y="18" 
+          font-family="'SF Pro Display', 'Segoe UI', 'Helvetica Neue', sans-serif" 
+          font-size="68" 
+          font-weight="600" 
+          fill="#1F2328" 
+          letter-spacing="10">HONE</text>
+    
+    <text x="-135" y="46" 
+          font-family="'SF Mono', 'Fira Code', 'Cascadia Code', monospace" 
+          font-size="13" 
+          fill="#0077B6" 
+          letter-spacing="5">NATIVE CODE EDITOR</text>
+  </g>
+
+  <!-- VARIANT 4: Monochrome -->
+  <g transform="translate(900, 680)">
+    <g transform="translate(-195, -28)">
+      <polygon points="24,0 0,28 24,56" fill="#E6EDF3" opacity="0.25"/>
+      <polygon points="24,0 48,28 24,56" fill="#E6EDF3" opacity="0.75"/>
+      <line x1="24" y1="0" x2="24" y2="56" stroke="#FFFFFF" stroke-width="1.5" opacity="0.8"/>
+      <circle cx="24" cy="0" r="2.5" fill="#FFFFFF"/>
+    </g>
+    
+    <text x="-135" y="18" 
+          font-family="'SF Pro Display', 'Segoe UI', 'Helvetica Neue', sans-serif" 
+          font-size="68" 
+          font-weight="600" 
+          fill="#E6EDF3" 
+          letter-spacing="10">HONE</text>
+    
+    <text x="-135" y="46" 
+          font-family="'SF Mono', 'Fira Code', 'Cascadia Code', monospace" 
+          font-size="13" 
+          fill="#8B949E" 
+          letter-spacing="5">NATIVE CODE EDITOR</text>
+  </g>
+
+  <!-- Dividers -->
+  <line x1="600" y1="70" x2="600" y2="440" stroke="#21262D" stroke-width="1"/>
+  <line x1="100" y1="460" x2="1100" y2="460" stroke="#21262D" stroke-width="1"/>
+  <line x1="600" y1="510" x2="600" y2="870" stroke="#21262D" stroke-width="1"/>
+
+</svg>

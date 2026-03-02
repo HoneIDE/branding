@@ -1,0 +1,32 @@
+{
+  "name": "@honeide/brand",
+  "version": "0.1.0",
+  "description": "Official brand assets, colors, and guidelines for the Hone ecosystem",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nicehone/brand"
+  },
+  "homepage": "https://hone.dev",
+  "author": "Skelpo GmbH",
+  "license": "SEE LICENSE IN LICENSE",
+  "files": [
+    "colors/",
+    "logos/svg/",
+    "typography/",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    "./colors": "./colors/colors.json",
+    "./colors/css": "./colors/hone-colors.css",
+    "./colors/tailwind": "./colors/tailwind-colors.js",
+    "./colors/ts": "./colors/colors.ts"
+  },
+  "keywords": [
+    "hone",
+    "brand",
+    "design-tokens",
+    "colors",
+    "logo"
+  ]
+}

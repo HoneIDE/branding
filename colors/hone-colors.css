@@ -1,0 +1,71 @@
+/*
+ * Hone Brand Colors
+ * https://github.com/nicehone/brand
+ *
+ * Usage:
+ *   @import url('path/to/hone-colors.css');
+ *   .element { color: var(--hone-teal); }
+ */
+
+:root {
+  /* ── Primary Brand ── */
+  --hone-teal: #00D4AA;
+  --hone-cyan: #00B4D8;
+  --hone-blue: #0077B6;
+  --hone-mint: #00FFD0;
+
+  /* ── Brand Gradient ── */
+  --hone-gradient: linear-gradient(135deg, #00D4AA 0%, #00B4D8 50%, #0077B6 100%);
+
+  /* ── Dark Theme ── */
+  --hone-dark-bg: #0D1117;
+  --hone-dark-surface: #161B22;
+  --hone-dark-elevated: #1C2128;
+  --hone-dark-border: #30363D;
+  --hone-dark-border-muted: #21262D;
+  --hone-dark-text: #E6EDF3;
+  --hone-dark-text-secondary: #8B949E;
+  --hone-dark-text-tertiary: #484F58;
+
+  /* ── Light Theme ── */
+  --hone-light-bg: #FFFFFF;
+  --hone-light-surface: #F6F8FA;
+  --hone-light-elevated: #EAEEF2;
+  --hone-light-border: #D0D7DE;
+  --hone-light-border-muted: #D8DEE4;
+  --hone-light-text: #1F2328;
+  --hone-light-text-secondary: #656D76;
+  --hone-light-text-tertiary: #8B949E;
+
+  /* ── Semantic ── */
+  --hone-success: #3FB950;
+  --hone-warning: #D29922;
+  --hone-error: #F85149;
+  --hone-info: #58A6FF;
+}
+
+/* Dark theme (default) */
+[data-theme="dark"],
+.hone-dark {
+  --hone-bg: var(--hone-dark-bg);
+  --hone-surface: var(--hone-dark-surface);
+  --hone-elevated: var(--hone-dark-elevated);
+  --hone-border: var(--hone-dark-border);
+  --hone-border-muted: var(--hone-dark-border-muted);
+  --hone-text: var(--hone-dark-text);
+  --hone-text-secondary: var(--hone-dark-text-secondary);
+  --hone-text-tertiary: var(--hone-dark-text-tertiary);
+}
+
+/* Light theme */
+[data-theme="light"],
+.hone-light {
+  --hone-bg: var(--hone-light-bg);
+  --hone-surface: var(--hone-light-surface);
+  --hone-elevated: var(--hone-light-elevated);
+  --hone-border: var(--hone-light-border);
+  --hone-border-muted: var(--hone-light-border-muted);
+  --hone-text: var(--hone-light-text);
+  --hone-text-secondary: var(--hone-light-text-secondary);
+  --hone-text-tertiary: var(--hone-light-text-tertiary);
+}
